@@ -1,27 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="230" viewBox="0 0 620 230" role="img" aria-label="TryHackMe profile snapshot for PADIGINATISURYA">
-<title>PADIGINATISURYA — TryHackMe profile snapshot</title>
-<desc>Capability score 73, highest league Ruby, ranking top 2 percent, highest streak 88 days, as of 1 January 2027.</desc>
-<rect x="1" y="1" width="618" height="228" rx="13" fill="#192235" stroke="#36445b" stroke-width="2"/>
-<rect x="20" y="24" width="5" height="42" rx="2.5" fill="#81aaff"/>
-<g font-family="Verdana, Arial, sans-serif">
-<text x="39" y="41" fill="#b3c6e6" font-size="13" font-weight="bold" letter-spacing="1.2">TRYHACKME</text>
-<text x="39" y="65" fill="#f4f7fd" font-size="19" font-weight="bold">PADIGINATISURYA</text>
-<path d="M20 87H600" stroke="#39475c"/>
-<g text-anchor="middle">
-<text x="92" y="126" fill="#f4f7fd" font-size="28" font-weight="bold">73</text>
-<text x="238" y="126" fill="#f4f7fd" font-size="28" font-weight="bold">Ruby</text>
-<text x="383" y="126" fill="#f4f7fd" font-size="28" font-weight="bold">Top 2%</text>
-<text x="528" y="126" fill="#f4f7fd" font-size="28" font-weight="bold">88</text>
-<g fill="#bbc8dd" font-size="11">
-<text x="92" y="150">Capability score</text>
-<text x="238" y="150">Highest league</text>
-<text x="383" y="150">Ranking</text>
-<text x="528" y="150">Highest streak (days)</text>
-</g>
-</g>
-<path d="M165 104V157M310 104V157M455 104V157" stroke="#36445b"/>
-<path d="M20 177H600" stroke="#39475c"/>
-<text x="39" y="203" fill="#a3b1c9" font-size="11">Profile snapshot · 01 Jan 2027</text>
-<text x="581" y="203" text-anchor="end" fill="#9cbaff" font-size="11" font-weight="bold">View live profile →</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="270" viewBox="0 0 620 270" role="img" aria-label="PADIGINATISURYA TryHackMe profile statistics as of January 1, 2027">
+  <title>TryHackMe — PADIGINATISURYA</title>
+  <desc>Profile snapshot: capability score 73, top 2 percent, highest streak 88 days. Not a live badge.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#202c42"/>
+      <stop offset="1" stop-color="#151d2e"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="1" y="1" width="618" height="268" rx="15"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="618" height="268" rx="15" fill="url(#bg)" stroke="#2d394f" stroke-width="2"/>
+  <g clip-path="url(#card)" fill="none" stroke="#7898bf" opacity=".09">
+    <path d="M-20 66H78L113 101H158M-20 111H44L92 159H139M-20 201H95L132 238H208M620 60H549L501 108H470M620 118H574L540 152H483M620 216H550L505 260H426" stroke-width="3"/>
+    <circle cx="158" cy="101" r="5"/><circle cx="139" cy="159" r="5"/><circle cx="208" cy="238" r="5"/><circle cx="470" cy="108" r="5"/><circle cx="483" cy="152" r="5"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="30" y="34" text-anchor="start" fill="#a5b1c5" font-size="13">tryhackme.com</text>
+    <circle cx="310" cy="76" r="40" fill="#101725" stroke="#597598" stroke-width="2"/>
+    <text x="310" y="89" fill="#e4edfc" font-size="30" font-weight="bold">PS</text>
+    <text x="310" y="145" fill="#f4f6fb" font-size="25" font-weight="bold">PADIGINATISURYA</text>
+    <g font-size="20" fill="#e7eefc" font-weight="bold">
+      <text x="140" y="192">73</text>
+      <text x="310" y="192">Top 2%</text>
+      <text x="480" y="192">88 days</text>
+    </g>
+    <g font-size="12" fill="#a5b1c5">
+      <text x="140" y="213">Capability score</text>
+      <text x="310" y="213">Ranking</text>
+      <text x="480" y="213">Highest streak</text>
+    </g>
+    <path d="M225 174V215M395 174V215" stroke="#40516a"/>
+    <text x="310" y="248" fill="#9baac1" font-size="11">Profile snapshot · 01 Jan 2027</text>
+  </g>
 </svg>
