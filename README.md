@@ -48,15 +48,30 @@
 <!-- PRACTICE AND LABS -->
 <h2 align="center">Practice and Labs</h2>
 
-<p align="center">
-  <a href="https://tryhackme.com/p/PADIGINATISURYA">
-    <img src="./assets/tryhackme-profile.svg" width="620" alt="TryHackMe profile snapshot: Top 2%, Ruby league, capability score 73, highest streak 88 days"/>
-  </a>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <th align="center" width="50%">LeetCode</th>
+    <th align="center" width="50%">TryHackMe</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <a href="https://leetcode.com/u/padiginati-surya/">
+        <img src="https://leetcard.jacoblin.cool/padiginati-surya?theme=dark&amp;font=JetBrains%20Mono&amp;ext=heatmap" width="100%" alt="LeetCode statistics and activity heatmap"/>
+      </a>
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <a href="https://tryhackme.com/p/PADIGINATISURYA">
+        <img src="./assets/tryhackme-profile.svg" width="100%" alt="TryHackMe profile snapshot — PADIGINATISURYA"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <p align="center">
   <a href="https://profile.hackthebox.com/profile/01a0fbfe-34a5-70f6-8bdb-3d45d1eb3c0b">
-    <img src="https://img.shields.io/badge/HACK%20THE%20BOX-VIEW%20PROFILE-262626?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=555555" alt="Hack The Box"/>
+    <img src="https://img.shields.io/badge/HACK%20THE%20BOX-PROFILE-262626?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=white&amp;labelColor=555555" alt="Hack The Box Profile"/>
   </a>
 </p>
 
