@@ -31,6 +31,9 @@
   <a href="https://profile.hackthebox.com/profile/01a0fbfe-34a5-70f6-8bdb-3d45d1eb3c0b">
     <img src="https://img.shields.io/badge/HACK%20THE%20BOX-PROFILE-262626?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=555555" alt="HTB Profile"/>
   </a>
+  <a href="https://www.hackerrank.com/profile/suryapadiginati3">
+    <img src="https://img.shields.io/badge/HACKERRANK-PROFILE-262626?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white&amp;labelColor=555555" alt="HackerRank Profile"/>
+  </a>
 </p>
 
 <br/>
@@ -72,6 +75,9 @@
 <p align="center">
   <a href="https://profile.hackthebox.com/profile/01a0fbfe-34a5-70f6-8bdb-3d45d1eb3c0b">
     <img src="https://img.shields.io/badge/HACK%20THE%20BOX-PROFILE-262626?style=for-the-badge&amp;logo=hackthebox&amp;logoColor=white&amp;labelColor=555555" alt="Hack The Box Profile"/>
+  </a>
+  <a href="https://www.hackerrank.com/profile/suryapadiginati3">
+    <img src="https://img.shields.io/badge/HACKERRANK-PROFILE-262626?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white&amp;labelColor=555555" alt="HackerRank Profile"/>
   </a>
 </p>
 
